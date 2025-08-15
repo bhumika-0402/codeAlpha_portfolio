@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bhumika Verma — Portfolio</title>
+  <meta name="description" content="Portfolio of Bhumika Verma — 2nd year IT student, web dev, Java enthusiast, AI/ML projects, event promoter" />
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body class="smooth">
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">BV</div>
+        <div>
+          <div style="font-weight:800">Bhumika Verma</div>
+          <div class="muted" style="font-size:13px">2nd year IT • Web Developer • Java • AI/ML enthusiast</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-ghost" href="#projects">Resume</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="intro">
+          <h1>Hi, I'm Bhumika. I build web apps and explore AI.</h1>
+          <p>I am a 2nd year IT student from Nagpur, skilled in Java and web development. I work on projects that connect students with alumni, build learning dashboards, and create useful tools like calculators and image galleries. I enjoy event promotion and creating real experiences with technology.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-ghost" href="mailto:your.email@example.com">Contact</a>
+          </div>
+        </div>
+        <aside class="photo">
+          <div class="avatar">BV</div>
+          <div style="text-align:center">
+            <div style="font-weight:700">Bhumika Verma</div>
+            <div class="muted" style="font-size:13px">Engineering • Web • AI</div>
+          </div>
+          <div class="skills">
+            <div class="chip">Java</div>
+            <div class="chip">HTML/CSS/JS</div>
+            <div class="chip">React (learning)</div>
+            <div class="chip">MySQL</div>
+            <div class="chip">AI/ML</div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about">
+        <div style="display:flex;gap:18px;align-items:flex-start">
+          <div style="flex:1">
+            <h2>About Me</h2>
+            <p class="muted">I completed my schooling at Keshav English School and Higher Secondary at OMEGA Public School. I value discipline, teamwork, and leadership. I enjoy public engagement and promotion roles, and I aim to secure a position in a reputed software company to apply my technical skills.</p>
+          </div>
+          <div style="width:320px">
+            <h3>Quick Info</h3>
+            <div class="project-meta">
+              <div class="chip">From: Balaghat</div>
+              <div class="chip">Located: Nagpur</div>
+              <div class="chip">Role: Student & Freelancer</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects">
+        <h2>Selected Projects</h2>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="web">Web Apps</button>
+          <button class="filter" data-filter="ai">AI/ML</button>
+          <button class="filter" data-filter="tools">Tools</button>
+        </div>
+        <div class="grid" id="gallery">
+          <div class="card" data-cat="web ai">
+            <div class="proj-thumb" style="background-image:url('https://images.unsplash.com/photo-1525373693465-9f3d0b0d1a9e?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=3e2e6b6b1d3c3a1e2f0b1a')"></div>
+            <div style="font-weight:700">AlumConnect</div>
+            <div class="muted">AI-based alumni-student connection hub with webinars and mentorship features.</div>
+            <div class="tags">
+              <div class="chip">React</div>
+              <div class="chip">Node</div>
+              <div class="chip">AI</div>
+            </div>
+            <div style="margin-top:10px;display:flex;gap:8px;justify-content:flex-end">
+              <button class="btn btn-ghost" data-open="AlumConnect">Details</button>
+            </div>
+          </div>
+
+          <div class="card" data-cat="web tools">
+            <div class="proj-thumb" style="background-image:url('https://images.unsplash.com/photo-1587613865768-8c7b17f0f1b8?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=9a8d3f6b8f0f9f5f7e8c')"></div>
+            <div style="font-weight:700">Learning Path Dashboard</div>
+            <div class="muted">Dashboard for curated learning resources, rewards, and challenges to boost engagement.</div>
+            <div class="tags"><div class="chip">Vue</div><div class="chip">Firebase</div></div>
+            <div style="margin-top:10px;display:flex;gap:8px;justify-content:flex-end">
+              <button class="btn btn-ghost" data-open="Learning Path Dashboard">Details</button>
+            </div>
+          </div>
+
+          <div class="card" data-cat="tools">
+            <div class="proj-thumb" style="background-image:url('https://images.unsplash.com/photo-1555949963-aa79dcee981d?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=0a8c3b4f9c8e5f2b1d6b')"></div>
+            <div style="font-weight:700">Smart Calculator</div>
+            <div class="muted">A modern calculator with real-time preview and keyboard support.</div>
+            <div class="tags"><div class="chip">HTML</div><div class="chip">JS</div></div>
+            <div style="margin-top:10px;display:flex;gap:8px;justify-content:flex-end">
+              <button class="btn btn-ghost" data-open="Smart Calculator">Details</button>
+            </div>
+          </div>
+
+          <div class="card" data-cat="web">
+            <div class="proj-thumb" style="background-image:url('https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=4a3d5b6c7f8e9a0b1c2d')"></div>
+            <div style="font-weight:700">Image Gallery</div>
+            <div class="muted">Responsive image gallery with lightbox, filters and smooth transitions.</div>
+            <div class="tags"><div class="chip">CSS</div><div class="chip">JS</div></div>
+            <div style="margin-top:10px;display:flex;gap:8px;justify-content:flex-end">
+              <button class="btn btn-ghost" data-open="Image Gallery">Details</button>
+            </div>
+          </div>
+
+          <div class="card" data-cat="ai">
+            <div class="proj-thumb" style="background-image:url('https://images.unsplash.com/photo-1531497865141-1f7f9a2f2f78?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=7c1d2b3a4e5f6a7b8c9d')"></div>
+            <div style="font-weight:700">SketchBuilder (Idea)</div>
+            <div class="muted">Prototype idea: AI-powered sketch generator for investigative sketches.</div>
+            <div class="tags"><div class="chip">Python</div><div class="chip">OpenCV</div></div>
+            <div style="margin-top:10px;display:flex;gap:8px;justify-content:flex-end">
+              <button class="btn btn-ghost" data-open="SketchBuilder">Details</button>
+            </div>
+          </div>
+
+          <div class="card" data-cat="web tools">
+            <div class="proj-thumb" style="background-image:url('https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1b2c3d4e5f6a7b8c9d0e')"></div>
+            <div style="font-weight:700">College Events Promo</div>
+            <div class="muted">Promotional content and scripts for college events like Infotsav and Avatar.</div>
+            <div class="tags"><div class="chip">Copywriting</div><div class="chip">Design</div></div>
+            <div style="margin-top:10px;display:flex;gap:8px;justify-content:flex-end">
+              <button class="btn btn-ghost" data-open="Events Promo">Details</button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+          <div class="chip">Java</div>
+          <div class="chip">HTML/CSS/JS</div>
+          <div class="chip">React</div>
+          <div class="chip">Python</div>
+          <div class="chip">MySQL</div>
+          <div class="chip">Git</div>
+          <div class="chip">Public Engagement</div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <div style="display:flex;gap:18px;align-items:flex-start">
+          <div style="flex:1">
+            <form class="contact-form" onsubmit="return submitForm(event)">
+              <input type="text" id="name" placeholder="Your name" required>
+              <input type="email" id="email" placeholder="Your email" required>
+              <textarea id="message" rows="6" placeholder="Message" required></textarea>
+              <div style="display:flex;gap:8px;justify-content:flex-start">
+                <button class="btn btn-primary" type="submit">Send</button>
+                <button class="btn btn-ghost" type="button" onclick="location.href='mailto:your.email@example.com'">Email</button>
+              </div>
+            </form>
+          </div>
+          <aside style="width:320px">
+            <h3>Get in touch</h3>
+            <div class="muted">Email: your.email@example.com</div>
+            <div class="muted" style="margin-top:8px">Location: Nagpur, India</div>
+            <div style="margin-top:12px" class="links">
+              <a href="#">LinkedIn</a>
+              <a href="#">GitHub</a>
+              <a href="#">Instagram</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> Bhumika Verma • Built with HTML, CSS & JavaScript</div>
+    </footer>
+  </div>
+
+  <div class="modal" id="modal">
+    <div class="modal-card" id="modalCard">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+        <div style="font-weight:800" id="modalTitle">Title</div>
+        <button class="close" id="closeModal">Close</button>
+      </div>
+      <div id="modalBody" class="muted">Details</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
